@@ -18,3 +18,7 @@ Lucide - https://lucide.dev/icons/
 
 Radix Icons - https://www.radix-ui.com/icons
 
+## Paraphrasing Tool
+
+Quillbot - https://quillbot.com/
+
