@@ -8,6 +8,13 @@ Project Tree Generator - https://woochanleee.github.io/project-tree-generator/
 
 ## Image Resouces
 
-Freepik -https://www.freepik.com/
+Freepik - https://www.freepik.com/
 
 Freepik Downloader - https://fpdl.in/
+
+## Icons Resources
+
+Lucide - https://lucide.dev/icons/
+
+Radix Icons - https://www.radix-ui.com/icons
+
