@@ -1,0 +1,1 @@
+HTML Arrow Symbol - https://www.toptal.com/designers/htmlarrows/arrows/
