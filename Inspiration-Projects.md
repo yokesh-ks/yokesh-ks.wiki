@@ -12,7 +12,7 @@ https://github.com/yokesh-ks/plane
 https://github.com/luisFilipePT/code-scope
 
 
-
+- [ChadNext](https://chadnext.moinulmoin.com/)
 - [Taxonomy](https://tx.shadcn.com/)
 - [Shadcn/ui](https://ui.shadcn.com/)
 - [Precedent](https://precedent.dev/)
